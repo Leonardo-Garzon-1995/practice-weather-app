@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Weather App</title>
+    <link href="styles.css" rel="stylesheet"/>
+  </head>
+
+  <body>
+    <h1>Weather</h1>
+    <div class="info-container" id="info-container" >
+      <h2 id="city-name"></h2>
+      <div id="main-temperature"></div>
+      <img id="weather-icon"/>
+      <label for="weather-icon" id="weather-status"></label>
+      <div id="sub-container">
+        <h3 class="feels-like">Feels Like</h3>
+        <p id="feels-like"></p>
+        <h3 class="humidity">Humidity</h3>
+        <p id="humidity"></p>
+        <h3 class="wind">Wind</h3>
+        <p id="wind"></p>
+        <h3 class="wind-gust">Wind Gust</h3>
+        <p id="wind-gust"></p>
+        <h3 class="weather-main">Main Weather</h3>
+        <p id="weather-main"></p>
+        <h3 class="location">Location</h3>
+        <p id="location"></p>
+      </div>
+    </div>    
+    <select id="city">
+      <option value=""></option>
+      <option value="new york">New York</option>
+      <option value="los angeles">Los Angeles</option>
+      <option value="chicago">Chicago</option>
+      <option value="paris">Paris</option>
+      <option value="tokyo">Tokyo</option>
+      <option value="london">London</option>
+    </select>
+    <button id="get-weather-btn">Get Weather</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
