@@ -5,8 +5,9 @@ const cityName = document.getElementById("city-name");
 const mainTemp = document.getElementById("main-temperature");
 const statusWeather = document.getElementById("weather-status");
 const icon = document.getElementById("weather-icon");
+require ("dotenv").config();
 
-const weatherAPI = "https://weather-proxy.freecodecamp.rocks/api/city/";
+const weatherAPI = process.env.WEATHER_API_KEY
 
 async function getWeather(city) {
   try {
